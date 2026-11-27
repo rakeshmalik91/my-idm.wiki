@@ -142,4 +142,4 @@ This project is actively developed with AI:
 
 ## 📄 License
 
-GPL-3.0-or-later
+This project is licensed under the [MIT License](LICENSE).
